@@ -1,0 +1,13 @@
+{
+  "title": "Agentic AI adoption brief",
+  "author": "David Charles Bourassa",
+  "origin": "ai-assisted",
+  "ai_disclosure": "Drafted with AI assistance under human direction; human reviewed and approved.",
+  "date": "2026-12-20",
+  "max_age_days": 365,
+  "purpose": "Summarize agentic AI adoption for engineering leadership",
+  "keywords": ["agentic", "evaluation", "mcp"],
+  "audience": "Engineering leadership",
+  "scope": "Adoption signals and evaluation practice, 2025-2026",
+  "text": "Agentic AI systems are moving from demos into production workflows, and evaluation practice is becoming the deciding discipline. Teams adopting the Model Context Protocol (mcp) gain a standard way to connect models to tools, but tool access without evaluation gates invites silent failure. This brief recommends pairing every agentic deployment with pass/fail evaluation of authenticity, relevance, context, timeliness, and verification before output ships. Adoption grew 40% year over year in surveyed engineering organizations (source: https://example.org/agentic-adoption-2026). The practical pattern is simple: declare origin, cite sources, date the work, and require human sign-off alongside automated checks."
+}
